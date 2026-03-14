@@ -28,7 +28,7 @@ python -u test_lora.py
 
 # 微调效果
 可以看到，模型的思考已经有了think模型了
-[screen.png]
+![screen.png](screen.png)
 
 
 # 参考文档

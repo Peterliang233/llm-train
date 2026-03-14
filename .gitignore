@@ -1,0 +1,7 @@
+sft/.ipynb_checkpoints/*
+merged-model/
+*.jsonl
+swanlog/
+temp/
+output/
+Qwen/
